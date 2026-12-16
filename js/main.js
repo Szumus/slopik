@@ -67,5 +67,23 @@ function watchSections() {
   }
 }
 
+// Napis nad hasłem: pisze się i kasuje w pętli.
+function typeLoop() {
+  const el = document.querySelector(".typed");
+  if (!el || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const text = el.dataset.text;
+  let i = text.length, dir = -1;
+  function tick() {
+    i += dir;
+    el.textContent = text.slice(0, i);
+    let wait = dir > 0 ? 80 : 40;
+    if (i === text.length) { dir = -1; wait = 2000; }
+    else if (i === 0) { dir = 1; wait = 500; }
+    setTimeout(tick, wait);
+  }
+  setTimeout(tick, 2000);
+}
+
 renderContact();
 watchSections();
+typeLoop();

@@ -113,6 +113,9 @@ h2 { font: 700 clamp(1.7rem, 3.6vw, 2.4rem)/1.1 var(--font-display); margin: 0 0
 .member ul { list-style: none; margin: .9rem 0 0; padding: .9rem 0 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: .4rem; }
 .member li { font: 500 .72rem/1 var(--font-mono); padding: .4rem .55rem; border: 1px solid var(--line); border-radius: 3px; color: var(--fg); }
 
+.team-more { font: 700 1.4rem/1.2 var(--font-display); margin: 2.5rem 0 1rem; }
+.nick { font: 400 .78rem/1.3 var(--font-mono); color: var(--muted); }
+
 /* plan prac */
 .roadmap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .col { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; }
